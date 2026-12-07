@@ -1,7 +1,7 @@
 {
   "version": 1,
   "archived_on": "2026-12-07",
-  "coverage": "Seven previously recovered transcripts plus three privacy-filtered exercise excerpts supplied on December 7, 2026. Dates of upload are not verified lesson dates; other historical sessions may remain outside this archive.",
+  "coverage": "Seven earlier recovered transcripts plus six sets of privacy-filtered lesson excerpts supplied on December 7, 2026. November 22–23 recording dates are inferred from the user's screenshot and upload order. Other historical sessions may remain outside this archive.",
   "transcripts": [
     {
       "id": "hiking-and-reported-speech",
@@ -235,6 +235,75 @@
         }
       ],
       "transcription_quality": "Selected excerpts of attachment-extracted ASR text; no speaker correction; not a complete transcript."
+    },
+    {
+      "id": "2026-11-22-verbal-periphrases-part-1",
+      "session_date": "2026-11-22",
+      "original_filename": null,
+      "topics": [
+        "secondhand furniture",
+        "seguir + gerundio",
+        "dejar de",
+        "ponerse a",
+        "acabar de"
+      ],
+      "path": "sessions/transcripts/2026-11-22-verbal-periphrases-part-1.txt",
+      "provided_on": "2026-12-07",
+      "session_date_basis": "inferred from supplied recording screenshot and order",
+      "archive_type": "selected pedagogical excerpts",
+      "redactions": [
+        {
+          "reason": "Non-exercise and personal conversation omitted; selected excerpts only"
+        }
+      ],
+      "transcription_quality": "Original ASR excerpts, not a complete or corrected transcript."
+    },
+    {
+      "id": "2026-11-22-verbal-periphrases-part-2",
+      "session_date": "2026-11-22",
+      "original_filename": "Pasted text(20261207-140147).txt",
+      "source_sha256": "e96813d7219afab6d99ef624729d2f7c03f17424c3927eba3b06759eb1db41cd",
+      "topics": [
+        "tener que",
+        "deber",
+        "deber de",
+        "llevar + duration",
+        "acabar + gerundio"
+      ],
+      "path": "sessions/transcripts/2026-11-22-verbal-periphrases-part-2.txt",
+      "provided_on": "2026-12-07",
+      "session_date_basis": "inferred from supplied recording screenshot and order",
+      "archive_type": "selected pedagogical excerpts",
+      "redactions": [
+        {
+          "reason": "Non-exercise and personal conversation omitted; selected excerpts only"
+        }
+      ],
+      "transcription_quality": "Original ASR excerpts, not a complete or corrected transcript."
+    },
+    {
+      "id": "2026-11-23-subjunctive-connectors",
+      "session_date": "2026-11-23",
+      "original_filename": "Pasted text (2)(6).txt",
+      "source_sha256": "0c80306896bcb2a68946bc937cab12839865fd81b397bd44a8f44649de487ac6",
+      "topics": [
+        "para que",
+        "a menos que",
+        "en caso de que",
+        "siempre y cuando",
+        "como si",
+        "imperfect subjunctive"
+      ],
+      "path": "sessions/transcripts/2026-11-23-subjunctive-connectors.txt",
+      "provided_on": "2026-12-07",
+      "session_date_basis": "inferred from supplied recording screenshot and order",
+      "archive_type": "selected pedagogical excerpts",
+      "redactions": [
+        {
+          "reason": "Non-exercise and personal conversation omitted; selected excerpts only"
+        }
+      ],
+      "transcription_quality": "Original ASR excerpts, not a complete or corrected transcript."
     }
   ]
 }
