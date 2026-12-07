@@ -5144,6 +5144,606 @@
           "mood": "indicative"
         }
       ]
+    },
+    {
+      "id": "L20261207_35",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I bought a secondhand sofa.",
+      "es": "Compré un sillón usado.",
+      "note": "Usado/a or de segunda mano; sillón is common in Argentina.",
+      "focus": [
+        "un sillón usado"
+      ],
+      "grammar": [
+        {
+          "text": "Compré",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_36",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "useful",
+      "en": "A neighbor sold me a refrigerator at a very good price.",
+      "es": "Un vecino me vendió una heladera a muy buen precio.",
+      "note": "Heladera (Argentina); nevera (Spain); refrigerador in other regions.",
+      "focus": [
+        "una heladera",
+        "a muy buen precio"
+      ],
+      "grammar": [
+        {
+          "text": "vendió",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_37",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "That worked out perfectly for me.",
+      "es": "Me vino genial.",
+      "note": "Venir bien/genial = suit someone or be convenient; vino is the preterite of venir.",
+      "focus": [
+        "Me vino genial"
+      ],
+      "grammar": [
+        {
+          "text": "vino",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_38",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "They gave us the bed as a gift; we didn't buy it.",
+      "es": "Nos regalaron la cama; no la compramos.",
+      "note": "Regalar = give as a gift; donar = donate. La replaces la cama.",
+      "focus": [
+        "Nos regalaron"
+      ],
+      "grammar": [
+        {
+          "text": "regalaron",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        },
+        {
+          "text": "compramos",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_39",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "He was about to move out.",
+      "es": "Estaba por mudarse.",
+      "note": "Estar por + infinitive expresses imminence, especially in Argentina; estar a punto de is another option.",
+      "focus": [
+        "Estaba por mudarse"
+      ],
+      "grammar": [
+        {
+          "text": "Estaba",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_40",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "useful",
+      "en": "Is the mattress comfortable?",
+      "es": "¿Es cómodo el colchón?",
+      "note": "Colchón = mattress.",
+      "focus": [
+        "el colchón"
+      ],
+      "grammar": [
+        {
+          "text": "Es",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_41",
+      "type": "sentence",
+      "category": "argentine",
+      "priority": "useful",
+      "en": "The neighborhood grocery store closed down.",
+      "es": "El almacén del barrio dejó de funcionar.",
+      "note": "Almacén can mean a neighborhood grocery store in Argentina; elsewhere it can mean warehouse. Dejar de + infinitive = stop doing.",
+      "focus": [
+        "El almacén del barrio",
+        "dejó de funcionar"
+      ],
+      "grammar": [
+        {
+          "text": "dejó",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_42",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I'm still going to dance classes.",
+      "es": "Sigo yendo a clases de baile.",
+      "note": "Seguir + gerund expresses continuation. Yendo is the gerund of ir.",
+      "focus": [
+        "Sigo yendo"
+      ],
+      "grammar": [
+        {
+          "text": "Sigo",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_43",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I stopped dancing last year.",
+      "es": "Dejé de bailar el año pasado.",
+      "note": "Dejar de + infinitive = stop doing an activity; unlike dejar + noun (leave something).",
+      "focus": [
+        "Dejé de bailar"
+      ],
+      "grammar": [
+        {
+          "text": "Dejé",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_44",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I burst into tears at the airport.",
+      "es": "Me puse a llorar en el aeropuerto.",
+      "note": "Ponerse a + infinitive = start doing, often suddenly; ponerse → me puse.",
+      "focus": [
+        "Me puse a llorar"
+      ],
+      "grammar": [
+        {
+          "text": "puse",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_45",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I couldn't stop looking at the paintings.",
+      "es": "No pude dejar de mirar las pinturas.",
+      "note": "Poder + infinitive, then dejar de + infinitive. No podía is an alternative for ongoing inability.",
+      "focus": [
+        "No pude dejar de mirar"
+      ],
+      "grammar": [
+        {
+          "text": "pude",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_46",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I've just left.",
+      "es": "Me acabo de ir.",
+      "note": "Acabar de + infinitive = just did something. Also acabo de irme; pronoun can precede acabo or attach to ir.",
+      "focus": [
+        "Me acabo de ir"
+      ],
+      "grammar": [
+        {
+          "text": "acabo",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_47",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I ended up spending three hours looking at old photos.",
+      "es": "Acabé pasando tres horas mirando fotos antiguas.",
+      "note": "Acabar + gerund = end up doing; contrast acabar de + infinitive = have just done.",
+      "focus": [
+        "Acabé pasando"
+      ],
+      "grammar": [
+        {
+          "text": "Acabé",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_48",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I have to finish drawing before I leave.",
+      "es": "Tengo que terminar de dibujar antes de irme.",
+      "note": "Tener que + infinitive = necessity; terminar de + infinitive = finish doing.",
+      "focus": [
+        "Tengo que terminar de dibujar"
+      ],
+      "grammar": [
+        {
+          "text": "Tengo",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_49",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I must keep the promise I made.",
+      "es": "Debo cumplir con la promesa que hice.",
+      "note": "Deber + infinitive can express duty or obligation. Cumplir con una promesa = keep a promise.",
+      "focus": [
+        "cumplir con la promesa"
+      ],
+      "grammar": [
+        {
+          "text": "Debo",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "hice",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_50",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "He must be working right now. (A guess)",
+      "es": "Debe de estar trabajando ahora mismo.",
+      "note": "Deber de + infinitive expresses probability; deber without de is also accepted for probability. For obligation, use deber + infinitive.",
+      "focus": [
+        "Debe de estar trabajando"
+      ],
+      "grammar": [
+        {
+          "text": "Debe",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_51",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "I haven't set foot in that country for five years.",
+      "es": "Llevo cinco años sin pisar ese país.",
+      "note": "Llevar + duration + sin + infinitive describes an accumulated period without doing something; compare llevar + gerund.",
+      "focus": [
+        "Llevo cinco años sin pisar"
+      ],
+      "grammar": [
+        {
+          "text": "Llevo",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_52",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "That wasn't part of my plans.",
+      "es": "No estaba entre mis planes.",
+      "note": "Estar entre mis planes = be among my plans; alternative: no lo tenía planeado.",
+      "focus": [
+        "entre mis planes"
+      ],
+      "grammar": [
+        {
+          "text": "estaba",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_53",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "He's in charge of doing the laundry.",
+      "es": "Él se encarga de lavar la ropa.",
+      "note": "Encargarse de + infinitive = be responsible for doing something.",
+      "focus": [
+        "se encarga de"
+      ],
+      "grammar": [
+        {
+          "text": "encarga",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_54",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "I drink coffee to wake myself up; I give you coffee so you wake up.",
+      "es": "Tomo café para despertarme; te doy café para que te despiertes.",
+      "note": "Same subject: para + infinitive; different subject: para que + subjunctive.",
+      "focus": [
+        "para despertarme",
+        "para que te despiertes"
+      ],
+      "grammar": [
+        {
+          "text": "Tomo",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "doy",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "despiertes",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_55",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "I'll send you the file when I finish working.",
+      "es": "Cuando termine de trabajar, te mandaré el archivo.",
+      "note": "Future time clause: cuando + present subjunctive; habitual: cuando termino de trabajar.",
+      "focus": [
+        "Cuando termine"
+      ],
+      "grammar": [
+        {
+          "text": "termine",
+          "tense": "present",
+          "mood": "subjunctive"
+        },
+        {
+          "text": "mandaré",
+          "tense": "future",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_56",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "I won't go out unless it stops raining.",
+      "es": "No voy a salir a menos que deje de llover.",
+      "note": "A menos que = unless; takes subjunctive. Dejar de llover = stop raining.",
+      "focus": [
+        "a menos que deje de llover"
+      ],
+      "grammar": [
+        {
+          "text": "voy",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "deje",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_57",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "Take an umbrella in case it rains.",
+      "es": "Llevá un paraguas en caso de que llueva.",
+      "note": "Argentine vos affirmative command llevá; en caso de que takes subjunctive.",
+      "focus": [
+        "en caso de que llueva"
+      ],
+      "grammar": [
+        {
+          "text": "Llevá",
+          "mood": "imperative"
+        },
+        {
+          "text": "llueva",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_58",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "You can use my car as long as you're careful.",
+      "es": "Podés usar mi auto siempre y cuando tengas cuidado.",
+      "note": "Argentine vos podés and auto; siempre y cuando + subjunctive; con tal de que can express a similar condition.",
+      "focus": [
+        "siempre y cuando tengas cuidado"
+      ],
+      "grammar": [
+        {
+          "text": "Podés",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "tengas",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_59",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "He talks as if he knew everything.",
+      "es": "Habla como si lo supiera todo.",
+      "note": "Como si + imperfect subjunctive. Saber: supieron → supiera. Distinct practice target: irregular past subjunctive.",
+      "focus": [
+        "como si lo supiera todo"
+      ],
+      "grammar": [
+        {
+          "text": "Habla",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "supiera",
+          "tense": "past",
+          "mood": "subjunctive",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_60",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "He left without anyone noticing.",
+      "es": "Se marchó sin que nadie se diera cuenta.",
+      "note": "Past sin que + imperfect subjunctive. Dar: dieron → diera; darse cuenta = notice/realize. No extra no after nadie here.",
+      "focus": [
+        "sin que nadie se diera cuenta"
+      ],
+      "grammar": [
+        {
+          "text": "marchó",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        },
+        {
+          "text": "diera",
+          "tense": "past",
+          "mood": "subjunctive",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_61",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "useful",
+      "en": "The audio keeps cutting out.",
+      "es": "El audio se sigue cortando.",
+      "note": "Seguir + gerund with reflexive pronoun: se sigue cortando or sigue cortándose.",
+      "focus": [
+        "se sigue cortando"
+      ],
+      "grammar": [
+        {
+          "text": "sigue",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_62",
+      "type": "sentence",
+      "category": "work",
+      "priority": "useful",
+      "en": "I'm going to file another complaint.",
+      "es": "Voy a volver a reclamar.",
+      "note": "Volver a + infinitive = do again; reclamar = complain or make a claim.",
+      "focus": [
+        "volver a reclamar"
+      ],
+      "grammar": [
+        {
+          "text": "Voy",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
     }
   ],
   "updated_at": "2026-12-07"
