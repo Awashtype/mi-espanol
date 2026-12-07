@@ -4422,7 +4422,729 @@
           "mood": "indicative"
         }
       ]
+    },
+    {
+      "id": "L20261207_01",
+      "type": "expression",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I have a toothache.",
+      "es": "Me duele un diente.",
+      "note": "Dolor de muelas is also common; me duele + singular body part.",
+      "focus": [
+        "Me duele un diente"
+      ],
+      "grammar": [
+        {
+          "text": "duele",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_02",
+      "type": "sentence",
+      "category": "food",
+      "priority": "useful",
+      "en": "Is it made with peanuts?",
+      "es": "¿Está hecho con maní?",
+      "note": "Maní in much of Latin America; cacahuete in Spain. Chufa is a different ingredient.",
+      "focus": [
+        "maní"
+      ],
+      "grammar": [
+        {
+          "text": "Está",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_03",
+      "type": "sentence",
+      "category": "culture",
+      "priority": "useful",
+      "en": "I went to see a contemporary dance performance.",
+      "es": "Fui a ver una actuación de danza contemporánea.",
+      "note": "Actuación = performance.",
+      "focus": [
+        "una actuación de danza contemporánea"
+      ],
+      "grammar": [
+        {
+          "text": "Fui",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_04",
+      "type": "expression",
+      "category": "study",
+      "priority": "essential",
+      "en": "How are you getting on with the exam?",
+      "es": "¿Cómo llevas lo del examen?",
+      "note": "Llevar algo bien/mal = to be getting on well/badly with it.",
+      "focus": [
+        "Cómo llevas"
+      ],
+      "grammar": [
+        {
+          "text": "llevas",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_05",
+      "type": "sentence",
+      "category": "study",
+      "priority": "essential",
+      "en": "I want to make the most of the opportunity to ask questions.",
+      "es": "Quiero aprovechar la oportunidad para hacer preguntas.",
+      "note": "Aprovechar = make use of / make the most of.",
+      "focus": [
+        "aprovechar la oportunidad"
+      ],
+      "grammar": [
+        {
+          "text": "Quiero",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_06",
+      "type": "sentence",
+      "category": "study",
+      "priority": "useful",
+      "en": "She's studying law.",
+      "es": "Estudia Derecho.",
+      "note": "Derecho = law as a field of study; abogado/a = lawyer.",
+      "focus": [
+        "Derecho"
+      ],
+      "grammar": [
+        {
+          "text": "Estudia",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_07",
+      "type": "sentence",
+      "category": "work",
+      "priority": "essential",
+      "en": "I want to practice public speaking and improvising.",
+      "es": "Quiero practicar hablar en público e improvisar.",
+      "note": "Use e rather than y before improvisar.",
+      "focus": [
+        "hablar en público",
+        "improvisar"
+      ],
+      "grammar": [
+        {
+          "text": "Quiero",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_08",
+      "type": "expression",
+      "category": "daily",
+      "priority": "essential",
+      "en": "Put yourself in someone else's shoes.",
+      "es": "Ponte en el lugar de otra persona.",
+      "note": "Natural equivalent of the English idiom; ponte is affirmative tú imperative.",
+      "focus": [
+        "en el lugar de otra persona"
+      ],
+      "grammar": [
+        {
+          "text": "Ponte",
+          "mood": "imperative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_09",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "Tell our friends the news, but don't tell Ana anything.",
+      "es": "Comunícales la noticia a nuestros amigos, pero no le cuentes nada a Ana.",
+      "note": "Affirmative tú: verb + pronoun; negative: no + pronoun + present subjunctive. Recipients are indirect objects.",
+      "focus": [
+        "Comunícales",
+        "no le cuentes"
+      ],
+      "grammar": [
+        {
+          "text": "Comunícales",
+          "mood": "imperative"
+        },
+        {
+          "text": "cuentes",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_10",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "Send them to all the guests. (The invitations)",
+      "es": "Envíalas a todos los invitados.",
+      "note": "Las replaces las invitaciones; attach to affirmative command. Accent preserves stress.",
+      "focus": [
+        "Envíalas"
+      ],
+      "grammar": [
+        {
+          "text": "Envíalas",
+          "mood": "imperative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_11",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "Explain them to the guests. (The instructions)",
+      "es": "Explícaselas a los invitados.",
+      "note": "Les becomes se before las; indirect object precedes direct object; attach both to affirmative command.",
+      "focus": [
+        "Explícaselas"
+      ],
+      "grammar": [
+        {
+          "text": "Explícaselas",
+          "mood": "imperative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_12",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "Put them around the trees, but don't leave them on all night. (The lights)",
+      "es": "Ponlas alrededor de los árboles, pero no las dejes encendidas toda la noche.",
+      "note": "Irregular tú command pon; negative no las dejes uses present subjunctive, with pronoun before verb.",
+      "focus": [
+        "Ponlas",
+        "no las dejes"
+      ],
+      "grammar": [
+        {
+          "text": "Ponlas",
+          "mood": "imperative"
+        },
+        {
+          "text": "dejes",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_13",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "Don't ask them for anything.",
+      "es": "No les pidas nada.",
+      "note": "Pedir → pida/pidas in present subjunctive; les is the indirect object.",
+      "focus": [
+        "No les pidas"
+      ],
+      "grammar": [
+        {
+          "text": "pidas",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_14",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I didn't want it to be awkward.",
+      "es": "No quería que fuera incómodo.",
+      "note": "Past querer + imperfect subjunctive when the subject differs. Incómodo = awkward/uncomfortable.",
+      "focus": [
+        "fuera incómodo"
+      ],
+      "grammar": [
+        {
+          "text": "quería",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "imperfect"
+        },
+        {
+          "text": "fuera",
+          "tense": "past",
+          "mood": "subjunctive",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_15",
+      "type": "sentence",
+      "category": "work",
+      "priority": "essential",
+      "en": "They charged us five times the usual amount.",
+      "es": "Nos cobraron cinco veces lo habitual.",
+      "note": "Cobrar = charge or collect money; pagar = pay.",
+      "focus": [
+        "Nos cobraron",
+        "lo habitual"
+      ],
+      "grammar": [
+        {
+          "text": "cobraron",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_16",
+      "type": "expression",
+      "category": "daily",
+      "priority": "essential",
+      "en": "It's getting late; I have to go.",
+      "es": "Se me está haciendo tarde; me tengo que ir.",
+      "note": "Se me + verb can express an event affecting the speaker.",
+      "focus": [
+        "Se me está haciendo tarde"
+      ],
+      "grammar": [
+        {
+          "text": "está haciendo",
+          "tense": "present",
+          "mood": "indicative",
+          "aspect": "progressive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_17",
+      "type": "expression",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I dropped my coffee.",
+      "es": "Se me ha caído el café.",
+      "note": "Accidental se + indirect object; caer is intransitive. Latin America often uses Se me cayó el café.",
+      "focus": [
+        "Se me ha caído"
+      ],
+      "grammar": [
+        {
+          "text": "ha caído",
+          "tense": "present",
+          "mood": "indicative",
+          "aspect": "perfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_18",
+      "type": "expression",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I'm undecided between the two options.",
+      "es": "Estoy indecisa entre las dos opciones.",
+      "note": "Indeciso/indecisa = undecided.",
+      "focus": [
+        "Estoy indecisa"
+      ],
+      "grammar": [
+        {
+          "text": "Estoy",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_19",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "useful",
+      "en": "I hope I win the raffle.",
+      "es": "Ojalá gane el sorteo.",
+      "note": "Sorteo or rifa = raffle/draw; ojalá + present subjunctive for a possible wish.",
+      "focus": [
+        "gane el sorteo"
+      ],
+      "grammar": [
+        {
+          "text": "gane",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_20",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "It wouldn't surprise me if he were capable of doing it.",
+      "es": "No me extrañaría que fuera capaz de hacerlo.",
+      "note": "No me extrañaría = it wouldn't surprise me; ser capaz de + infinitive. Conditional + imperfect subjunctive.",
+      "focus": [
+        "No me extrañaría",
+        "capaz de hacerlo"
+      ],
+      "grammar": [
+        {
+          "text": "extrañaría",
+          "tense": "conditional",
+          "mood": "indicative"
+        },
+        {
+          "text": "fuera",
+          "tense": "past",
+          "mood": "subjunctive",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_21",
+      "type": "expression",
+      "category": "daily",
+      "priority": "essential",
+      "en": "That's not my thing.",
+      "es": "Eso no es lo mío.",
+      "note": "Idiomatic equivalent of not my cup of tea.",
+      "focus": [
+        "no es lo mío"
+      ],
+      "grammar": [
+        {
+          "text": "es",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_22",
+      "type": "expression",
+      "category": "daily",
+      "priority": "useful",
+      "en": "That's none of my business.",
+      "es": "Eso no es asunto mío.",
+      "note": "Asunto = matter/issue; asuntos pendientes = unresolved matters.",
+      "focus": [
+        "asunto mío"
+      ],
+      "grammar": [
+        {
+          "text": "es",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_23",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "Things didn't turn out as I expected.",
+      "es": "Las cosas no salieron como esperaba.",
+      "note": "Salir bien/mal = turn out well/badly. Espero que me salga bien is the corresponding wish.",
+      "focus": [
+        "no salieron como esperaba"
+      ],
+      "grammar": [
+        {
+          "text": "salieron",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        },
+        {
+          "text": "esperaba",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_24",
+      "type": "expression",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I was under the impression that...",
+      "es": "Tenía entendido que...",
+      "note": "More formal than pensaba que; introduces prior understanding.",
+      "focus": [
+        "Tenía entendido que"
+      ],
+      "grammar": [
+        {
+          "text": "Tenía",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_25",
+      "type": "sentence",
+      "category": "food",
+      "priority": "useful",
+      "en": "The duck is crispy and the sauce is thick.",
+      "es": "El pato está crujiente y la salsa es espesa.",
+      "note": "Crujiente = crispy/crunchy; espeso/a = thick in consistency.",
+      "focus": [
+        "crujiente",
+        "espesa"
+      ],
+      "grammar": [
+        {
+          "text": "está",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "es",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_26",
+      "type": "sentence",
+      "category": "plants",
+      "priority": "useful",
+      "en": "I saw a palm tree at the plant nursery.",
+      "es": "Vi una palmera en el vivero.",
+      "note": "Palmera = palm tree; vivero = plant nursery.",
+      "focus": [
+        "una palmera",
+        "el vivero"
+      ],
+      "grammar": [
+        {
+          "text": "Vi",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_27",
+      "type": "sentence",
+      "category": "plants",
+      "priority": "essential",
+      "en": "I hope the plant survives.",
+      "es": "Ojalá sobreviva la planta.",
+      "note": "Present subjunctive of sobrevivir, an uncertain but possible outcome. Contrast ojalá estuviera sana (wish contrary to current circumstances).",
+      "focus": [
+        "Ojalá sobreviva"
+      ],
+      "grammar": [
+        {
+          "text": "sobreviva",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_28",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "It's essential that everyone knows the rules.",
+      "es": "Es imprescindible que todos conozcan las normas.",
+      "note": "Conocer: conozco → conozca, conozcan. Imprescindible = absolutely necessary.",
+      "focus": [
+        "Es imprescindible que"
+      ],
+      "grammar": [
+        {
+          "text": "Es",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "conozcan",
+          "tense": "present",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_29",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "I was surprised that nobody asked a question.",
+      "es": "Me sorprendió que nadie hiciera una pregunta.",
+      "note": "Hacer → hicieron → hiciera; past emotion + imperfect subjunctive.",
+      "focus": [
+        "Me sorprendió que"
+      ],
+      "grammar": [
+        {
+          "text": "sorprendió",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "preterite"
+        },
+        {
+          "text": "hiciera",
+          "tense": "past",
+          "mood": "subjunctive",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_30",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "We were looking for someone who had experience.",
+      "es": "Buscábamos a alguien que tuviera experiencia.",
+      "note": "Past search for an unspecified person: imperfect subjunctive. Present: buscamos a alguien que tenga experiencia.",
+      "focus": [
+        "a alguien que tuviera"
+      ],
+      "grammar": [
+        {
+          "text": "Buscábamos",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "imperfect"
+        },
+        {
+          "text": "tuviera",
+          "tense": "past",
+          "mood": "subjunctive",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_31",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "I'm glad they were able to resolve their differences.",
+      "es": "Me alegro de que hayan podido resolver sus diferencias.",
+      "note": "Present perfect subjunctive: hayan + participle; de que after alegrarse.",
+      "focus": [
+        "hayan podido"
+      ],
+      "grammar": [
+        {
+          "text": "alegro",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "hayan podido",
+          "tense": "present",
+          "mood": "subjunctive",
+          "aspect": "perfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_32",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "The teacher wanted her students to draw their own conclusions.",
+      "es": "La profesora quería que sus alumnos sacaran sus propias conclusiones.",
+      "note": "Sacar conclusiones = draw conclusions. Quería + imperfect subjunctive.",
+      "focus": [
+        "sacaran sus propias conclusiones"
+      ],
+      "grammar": [
+        {
+          "text": "quería",
+          "tense": "past",
+          "mood": "indicative",
+          "form": "imperfect"
+        },
+        {
+          "text": "sacaran",
+          "tense": "past",
+          "mood": "subjunctive",
+          "form": "imperfect"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_33",
+      "type": "sentence",
+      "category": "work",
+      "priority": "useful",
+      "en": "Cubicles offer more privacy.",
+      "es": "Los cubículos ofrecen más privacidad.",
+      "note": "Privado/a is the adjective; privacidad is the noun.",
+      "focus": [
+        "cubículos",
+        "privacidad"
+      ],
+      "grammar": [
+        {
+          "text": "ofrecen",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261207_34",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "useful",
+      "en": "I want to spend more time on my hobbies.",
+      "es": "Quiero dedicar más tiempo a mis aficiones.",
+      "note": "Aficiones = hobbies; pasatiempos is also common.",
+      "focus": [
+        "dedicar más tiempo a mis aficiones"
+      ],
+      "grammar": [
+        {
+          "text": "Quiero",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-11-18"
+  "updated_at": "2026-12-07"
 }
