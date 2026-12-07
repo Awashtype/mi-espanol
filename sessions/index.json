@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "archived_on": "2026-10-28",
-  "coverage": "Seven recovered transcripts; two supplied on Oct 28, 2026, included as redacted public copies. provided_on is the supplied filename date, not a verified lesson date. Other historical sessions may remain outside this archive.",
+  "archived_on": "2026-12-07",
+  "coverage": "Seven previously recovered transcripts plus three privacy-filtered exercise excerpts supplied on December 7, 2026. Dates of upload are not verified lesson dates; other historical sessions may remain outside this archive.",
   "transcripts": [
     {
       "id": "hiking-and-reported-speech",
@@ -175,6 +175,66 @@
         }
       ],
       "transcription_quality": "Unedited imperfect ASR outside explicit redactions, incidental opening music removal and name anonymization; uncertain speaker attribution."
+    },
+    {
+      "id": "2026-12-07-imperative-pronouns",
+      "path": "sessions/transcripts/2026-12-07-imperative-pronouns.txt",
+      "original_filename": "Pasted text(20261207-131711).txt",
+      "provided_on": "2026-12-07",
+      "session_date": null,
+      "topics": [
+        "imperative",
+        "direct and indirect object pronouns",
+        "affirmative and negative commands"
+      ],
+      "source_sha256": "0794e8bcae5622609c3b2f2285d60dde257fc7db7c6817b8b0d5c5af6746e7b0",
+      "archive_type": "selected pedagogical excerpts",
+      "redactions": [
+        {
+          "reason": "Non-exercise conversation omitted for privacy; only selected grammar and vocabulary exercises retained"
+        }
+      ],
+      "transcription_quality": "Selected excerpts of attachment-extracted ASR text; no speaker correction; not a complete transcript."
+    },
+    {
+      "id": "2026-12-07-everyday-expressions",
+      "path": "sessions/transcripts/2026-12-07-everyday-expressions.txt",
+      "original_filename": "Pasted text (2)(5).txt",
+      "provided_on": "2026-12-07",
+      "session_date": null,
+      "topics": [
+        "everyday expressions",
+        "accidental se",
+        "conditional and imperfect subjunctive"
+      ],
+      "source_sha256": "5d0a3635631b98872404cdeb8416d084a0e0b5c0f0adb47dbef2db7baeb8043c",
+      "archive_type": "selected pedagogical excerpts",
+      "redactions": [
+        {
+          "reason": "Non-exercise conversation omitted for privacy; only selected grammar and vocabulary exercises retained"
+        }
+      ],
+      "transcription_quality": "Selected excerpts of attachment-extracted ASR text; no speaker correction; not a complete transcript."
+    },
+    {
+      "id": "2026-12-07-subjunctive-review",
+      "path": "sessions/transcripts/2026-12-07-subjunctive-review.txt",
+      "original_filename": "Pasted text (3)(1).txt",
+      "provided_on": "2026-12-07",
+      "session_date": null,
+      "topics": [
+        "present subjunctive",
+        "imperfect subjunctive",
+        "present perfect subjunctive"
+      ],
+      "source_sha256": "06724c4e97a3ef9027480f34535bf2c6cf2010ca2f78117fa5d4a248b9dfa2b0",
+      "archive_type": "selected pedagogical excerpts",
+      "redactions": [
+        {
+          "reason": "Non-exercise conversation omitted for privacy; only selected grammar and vocabulary exercises retained"
+        }
+      ],
+      "transcription_quality": "Selected excerpts of attachment-extracted ASR text; no speaker correction; not a complete transcript."
     }
   ]
 }
