@@ -5744,7 +5744,733 @@
           "mood": "indicative"
         }
       ]
+    },
+    {
+      "id": "L20261228_01",
+      "type": "sentence",
+      "category": "travel",
+      "priority": "essential",
+      "en": "I stayed at a hostel.",
+      "es": "Me alojé en un hostal.",
+      "note": "Alojarse en = stay at accommodation; acostarse = go to bed.",
+      "grammar": [
+        {
+          "text": "alojé",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_02",
+      "type": "sentence",
+      "category": "sports",
+      "priority": "essential",
+      "en": "I went surfing on my own.",
+      "es": "Fui a surfear por mi cuenta.",
+      "note": "Por mi cuenta = independently; also hacer surf.",
+      "grammar": [
+        {
+          "text": "Fui",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_03",
+      "type": "sentence",
+      "category": "sports",
+      "priority": "essential",
+      "en": "I struggled to maintain my balance.",
+      "es": "Me costaba mantener el equilibrio.",
+      "note": "Me costaba + infinitive describes an ongoing difficulty.",
+      "grammar": [
+        {
+          "text": "costaba",
+          "tense": "past",
+          "form": "imperfect",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_04",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "After two or three days, I already felt comfortable.",
+      "es": "Al cabo de dos o tres días, ya me sentía cómoda.",
+      "note": "Al cabo de = after a period of time.",
+      "grammar": [
+        {
+          "text": "sentía",
+          "tense": "past",
+          "form": "imperfect",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_05",
+      "type": "sentence",
+      "category": "nature",
+      "priority": "essential",
+      "en": "I got stung by a jellyfish.",
+      "es": "Me picó una medusa.",
+      "note": "Picar; the jellyfish is the grammatical subject.",
+      "grammar": [
+        {
+          "text": "picó",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_06",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I hurt myself.",
+      "es": "Me hice daño.",
+      "note": "Hacerse daño. You could hurt yourself = Podés hacerte daño (vos).",
+      "grammar": [
+        {
+          "text": "hice",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_07",
+      "type": "sentence",
+      "category": "sports",
+      "priority": "essential",
+      "en": "I like horseback riding.",
+      "es": "Me gusta montar a caballo.",
+      "note": "Montar a caballo, not andar el caballo.",
+      "grammar": [
+        {
+          "text": "gusta",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_08",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "It's warmer than last year.",
+      "es": "Hace más calor que el año pasado.",
+      "note": "Use hacer for weather, not estar.",
+      "grammar": [
+        {
+          "text": "Hace",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_09",
+      "type": "sentence",
+      "category": "sports",
+      "priority": "essential",
+      "en": "I fell several times.",
+      "es": "Me caí varias veces.",
+      "note": "Caerse; preterite caí has an accent.",
+      "grammar": [
+        {
+          "text": "caí",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_10",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I wanted to grow my hair out.",
+      "es": "Quería dejarme crecer el pelo.",
+      "note": "Dejarse crecer el pelo.",
+      "grammar": [
+        {
+          "text": "Quería",
+          "tense": "past",
+          "form": "imperfect",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_11",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I have to pay for it out of pocket.",
+      "es": "Tengo que pagarlo de mi bolsillo.",
+      "note": "De mi bolsillo = out of my own pocket.",
+      "grammar": [
+        {
+          "text": "Tengo",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_12",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "I want to get a second opinion.",
+      "es": "Quiero pedir una segunda opinión.",
+      "note": "Pedir una segunda opinión; feminine segunda.",
+      "grammar": [
+        {
+          "text": "Quiero",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_13",
+      "type": "sentence",
+      "category": "study",
+      "priority": "essential",
+      "en": "A year from now I want to speak Spanish fluently.",
+      "es": "De aquí a un año quiero hablar español con fluidez.",
+      "note": "De aquí a + time; con fluidez.",
+      "grammar": [
+        {
+          "text": "quiero",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_14",
+      "type": "sentence",
+      "category": "travel",
+      "priority": "essential",
+      "en": "As soon as I can, I'm going to travel more.",
+      "es": "En cuanto pueda, voy a viajar más.",
+      "note": "Future en cuanto + present subjunctive.",
+      "grammar": [
+        {
+          "text": "pueda",
+          "tense": "present",
+          "mood": "subjunctive"
+        },
+        {
+          "text": "voy",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_15",
+      "type": "sentence",
+      "category": "fitness",
+      "priority": "essential",
+      "en": "I want to focus on improving my mobility.",
+      "es": "Quiero centrarme en mejorar mi movilidad.",
+      "note": "Centrarse en + infinitive or noun.",
+      "grammar": [
+        {
+          "text": "Quiero",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_16",
+      "type": "sentence",
+      "category": "travel",
+      "priority": "essential",
+      "en": "I want to visit my parents at least once a year.",
+      "es": "Quiero visitar a mis padres al menos una vez al año.",
+      "note": "Personal a before people; al menos = at least.",
+      "grammar": [
+        {
+          "text": "Quiero",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_17",
+      "type": "sentence",
+      "category": "travel",
+      "priority": "essential",
+      "en": "I had a layover in Hong Kong.",
+      "es": "Hice escala en Hong Kong.",
+      "note": "Hacer escala en a city.",
+      "grammar": [
+        {
+          "text": "Hice",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_18",
+      "type": "sentence",
+      "category": "travel",
+      "priority": "essential",
+      "en": "It's one of my favorite places.",
+      "es": "Es uno de mis lugares favoritos.",
+      "note": "Uno de + plural noun; favoritos agrees with lugares.",
+      "grammar": [
+        {
+          "text": "Es",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_19",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "essential",
+      "en": "Can you make it a little bigger?",
+      "es": "¿Podés agrandarlo un poco?",
+      "note": "Argentine vos; tú: ¿Puedes agrandarlo un poco?",
+      "grammar": [
+        {
+          "text": "Podés",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_20",
+      "type": "sentence",
+      "category": "travel",
+      "priority": "essential",
+      "en": "What kind of experience are you looking for?",
+      "es": "¿Qué tipo de experiencia estás buscando?",
+      "note": "Qué tipo de + noun.",
+      "grammar": [
+        {
+          "text": "estás buscando",
+          "tense": "present",
+          "mood": "indicative",
+          "aspect": "progressive"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_21",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "Did you send her a message? Yes, I sent her one.",
+      "es": "¿Le mandaste un mensaje? Sí, le mandé uno.",
+      "note": "Le refers to the recipient; uno substitutes un mensaje.",
+      "grammar": [
+        {
+          "text": "mandaste",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        },
+        {
+          "text": "mandé",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_22",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "Did you read the news? No, I didn't.",
+      "es": "¿Leíste las noticias? No, no las leí.",
+      "note": "Las agrees with noticias: feminine plural direct object.",
+      "grammar": [
+        {
+          "text": "Leíste",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        },
+        {
+          "text": "leí",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_23",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "Can I borrow your book? Yes, I'll lend it to you.",
+      "es": "¿Me prestás tu libro? Sí, te lo presto.",
+      "note": "Vos prestás; te (recipient) + lo (book). Prestar = lend.",
+      "grammar": [
+        {
+          "text": "prestás",
+          "tense": "present",
+          "mood": "indicative"
+        },
+        {
+          "text": "presto",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_24",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "I already know them (the neighbors).",
+      "es": "Ya los conozco.",
+      "note": "Conocer people, not saber; los = masculine plural vecinos.",
+      "grammar": [
+        {
+          "text": "conozco",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_25",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "I bought them last month (the tickets).",
+      "es": "Los compré el mes pasado.",
+      "note": "Los replaces los pasajes; plural direct object.",
+      "grammar": [
+        {
+          "text": "compré",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_26",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "He asked to borrow them from me (the letters).",
+      "es": "Me las pidió prestadas.",
+      "note": "Me = from me; las = cartas; prestadas agrees with cartas.",
+      "grammar": [
+        {
+          "text": "pidió",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_27",
+      "type": "sentence",
+      "category": "grammar",
+      "priority": "essential",
+      "en": "She wanted you to have it (the box).",
+      "es": "Quería que la tuvieras tú.",
+      "note": "La replaces la caja; imperfect subjunctive after past quería que. Retains the reading's tú.",
+      "grammar": [
+        {
+          "text": "Quería",
+          "tense": "past",
+          "form": "imperfect",
+          "mood": "indicative"
+        },
+        {
+          "text": "tuvieras",
+          "tense": "past",
+          "form": "imperfect",
+          "mood": "subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_28",
+      "type": "expression",
+      "category": "sports",
+      "priority": "useful",
+      "en": "To paddle on the surfboard.",
+      "es": "Remar sobre la tabla.",
+      "note": "Remar = paddle; tabla de surf."
+    },
+    {
+      "id": "L20261228_29",
+      "type": "expression",
+      "category": "sports",
+      "priority": "useful",
+      "en": "To read the waves and catch a wave.",
+      "es": "Leer las olas y agarrar una ola.",
+      "note": "Agarrar in Argentina; coger una ola in Spain; also tomar una ola."
+    },
+    {
+      "id": "L20261228_30",
+      "type": "expression",
+      "category": "sports",
+      "priority": "useful",
+      "en": "To bend your knees.",
+      "es": "Flexionar las rodillas.",
+      "note": "Rodillas, not rodillos; also doblar las rodillas."
+    },
+    {
+      "id": "L20261228_31",
+      "type": "sentence",
+      "category": "nature",
+      "priority": "useful",
+      "en": "The seabed is sandy.",
+      "es": "El fondo del mar es de arena.",
+      "note": "En el fondo = at the bottom; arena = sand.",
+      "grammar": [
+        {
+          "text": "es",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_32",
+      "type": "expression",
+      "category": "nature",
+      "priority": "useful",
+      "en": "High tide, low tide.",
+      "es": "La marea alta, la marea baja.",
+      "note": "Marea is feminine; la marea cambia."
+    },
+    {
+      "id": "L20261228_33",
+      "type": "sentence",
+      "category": "nature",
+      "priority": "useful",
+      "en": "A jellyfish's tentacle.",
+      "es": "El tentáculo de una medusa.",
+      "note": "Masculine tentáculo."
+    },
+    {
+      "id": "L20261228_34",
+      "type": "expression",
+      "category": "daily",
+      "priority": "useful",
+      "en": "The snow is melting.",
+      "es": "La nieve se está derritiendo.",
+      "note": "Derretirse = melt intransitively; derretir algo = melt something.",
+      "grammar": [
+        {
+          "text": "está derritiendo",
+          "tense": "present",
+          "mood": "indicative",
+          "aspect": "progressive"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_35",
+      "type": "sentence",
+      "category": "nature",
+      "priority": "useful",
+      "en": "There was a flood.",
+      "es": "Hubo una inundación.",
+      "note": "Inundación is feminine.",
+      "grammar": [
+        {
+          "text": "Hubo",
+          "tense": "past",
+          "form": "preterite",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_36",
+      "type": "expression",
+      "category": "sports",
+      "priority": "useful",
+      "en": "A polo match.",
+      "es": "Un partido de polo.",
+      "note": "Partido, not match."
+    },
+    {
+      "id": "L20261228_37",
+      "type": "expression",
+      "category": "sports",
+      "priority": "useful",
+      "en": "Ball sports.",
+      "es": "Los deportes de pelota.",
+      "note": "También deportes con pelota."
+    },
+    {
+      "id": "L20261228_38",
+      "type": "sentence",
+      "category": "daily",
+      "priority": "useful",
+      "en": "I'm going to the salon to get a layered haircut.",
+      "es": "Voy a la peluquería a cortarme el pelo a capas.",
+      "note": "Peluquería; a capas or en capas.",
+      "grammar": [
+        {
+          "text": "Voy",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_39",
+      "type": "expression",
+      "category": "daily",
+      "priority": "useful",
+      "en": "I need a filling for a cavity.",
+      "es": "Necesito un empaste para una caries.",
+      "note": "Caries is feminine; empaste or arreglo (Argentina).",
+      "grammar": [
+        {
+          "text": "Necesito",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
+    },
+    {
+      "id": "L20261228_40",
+      "type": "expression",
+      "category": "daily",
+      "priority": "useful",
+      "en": "A root canal and a dental crown.",
+      "es": "Una endodoncia y una corona dental.",
+      "note": "Endodoncia or tratamiento de conducto (Argentina)."
+    },
+    {
+      "id": "L20261228_41",
+      "type": "expression",
+      "category": "culture",
+      "priority": "useful",
+      "en": "To read sheet music.",
+      "es": "Leer una partitura.",
+      "note": "Partitura = musical score."
+    },
+    {
+      "id": "L20261228_42",
+      "type": "expression",
+      "category": "sports",
+      "priority": "useful",
+      "en": "To do acrobatics.",
+      "es": "Hacer acrobacias.",
+      "note": "Feminine plural."
+    },
+    {
+      "id": "L20261228_43",
+      "type": "expression",
+      "category": "sports",
+      "priority": "useful",
+      "en": "To have quick reflexes.",
+      "es": "Tener buenos reflejos.",
+      "note": "Reflejo can also mean reflection."
+    },
+    {
+      "id": "L20261228_44",
+      "type": "expression",
+      "category": "daily",
+      "priority": "useful",
+      "en": "A padded seat.",
+      "es": "Un asiento acolchado.",
+      "note": "Acolchado = padded, cushioned."
+    },
+    {
+      "id": "L20261228_45",
+      "type": "expression",
+      "category": "daily",
+      "priority": "useful",
+      "en": "At the beginning, middle and end of the year.",
+      "es": "A principios de año, a mediados de año y a finales de año.",
+      "note": "A principios, a mediados, a finales de + period."
+    },
+    {
+      "id": "L20261228_46",
+      "type": "expression",
+      "category": "food",
+      "priority": "useful",
+      "en": "Ginger juice.",
+      "es": "El jugo de jengibre.",
+      "note": "Jugo in Latin America; zumo in Spain."
+    },
+    {
+      "id": "L20261228_47",
+      "type": "expression",
+      "category": "food",
+      "priority": "useful",
+      "en": "Glutinous rice with sesame.",
+      "es": "Arroz glutinoso con sésamo.",
+      "note": "Sésamo or ajonjolí."
+    },
+    {
+      "id": "L20261228_48",
+      "type": "expression",
+      "category": "food",
+      "priority": "useful",
+      "en": "The filling and the outer layer.",
+      "es": "El relleno y la envoltura.",
+      "note": "Relleno = filling; envoltura = wrapping or outer layer."
+    },
+    {
+      "id": "L20261228_49",
+      "type": "expression",
+      "category": "food",
+      "priority": "useful",
+      "en": "A veal steak.",
+      "es": "Un filete de ternera.",
+      "note": "Ternera = veal; regional usage varies."
+    },
+    {
+      "id": "L20261228_50",
+      "type": "sentence",
+      "category": "nature",
+      "priority": "useful",
+      "en": "I love the landscapes.",
+      "es": "Me encantan los paisajes.",
+      "note": "Paisaje is masculine; plural subject requires encantan.",
+      "grammar": [
+        {
+          "text": "encantan",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-28"
 }
